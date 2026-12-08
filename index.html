@@ -7,49 +7,53 @@
 <meta name="description" content="From getting a wallet to a registered agent identity: the plain-words guide to buying, owning, and running an ApEd ape on Base.">
 <style>
   :root{
-    --yellow:#ffd21f; --ink:#141414; --paper:#fffdf5; --red:#e23b2e; --blue:#2743e0;
-    --card:#ffffff; --line:#141414;
+    --gold:#c9a227; --gold2:#e8c766; --cream:#f4ecd9; --dim:#b3a888; --ink:#0b0906; --red:#e2483d;
+    --paper:#070503; --card:#1c130a; --line:#c9a227; --blue:#e8c766;
   }
   *{box-sizing:border-box}
-  body{margin:0;font-family:Verdana,Geneva,Tahoma,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
-  .hazard{height:18px;background:repeating-linear-gradient(45deg,var(--yellow) 0 22px,var(--ink) 22px 44px)}
-  header{background:var(--yellow);border-bottom:5px solid var(--ink);padding:34px 18px 26px;text-align:center}
-  header .kicker{font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:13px}
-  header h1{font-size:clamp(38px,8vw,74px);margin:6px 0 4px;line-height:1.02;text-transform:uppercase}
-  header h1 .out{color:var(--paper);-webkit-text-stroke:2px var(--ink)}
+  body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--cream);line-height:1.55}
+  header{background:linear-gradient(180deg,#2c1e0e,#140d05);border-bottom:3px solid var(--gold);padding:34px 18px 26px;text-align:center;color:var(--cream)}
+  header .kicker{font-family:Verdana,sans-serif;font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:13px;color:var(--dim)}
+  header h1{font-size:clamp(38px,8vw,74px);margin:6px 0 4px;line-height:1.02;text-transform:uppercase;color:var(--gold2);text-shadow:0 0 22px rgba(232,199,102,.35)}
+  header h1 .out{color:transparent;-webkit-text-stroke:2px var(--gold2)}
   header p.sub{font-size:clamp(16px,3.4vw,22px);max-width:720px;margin:10px auto 0}
   .wrap{max-width:920px;margin:0 auto;padding:0 16px 60px}
   .faces{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px auto 0;max-width:920px;padding:0 16px}
   .faces figure{margin:0;width:31%;min-width:150px}
-  .faces img{width:100%;border:4px solid var(--ink);border-radius:10px;display:block}
-  .faces figcaption{text-align:center;font-size:12px;font-weight:bold;margin-top:5px;text-transform:uppercase;letter-spacing:1px}
+  .faces img{width:100%;border:4px solid var(--gold);border-radius:10px;display:block;box-shadow:0 12px 26px rgba(0,0,0,.75)}
+  .faces figcaption{font-family:Verdana,sans-serif;text-align:center;font-size:12px;font-weight:bold;margin-top:5px;text-transform:uppercase;letter-spacing:1px;color:var(--dim)}
   section{margin-top:38px}
-  h2{font-size:clamp(24px,5vw,36px);text-transform:uppercase;margin:0 0 6px;line-height:1.15}
-  h2 .tag{background:var(--ink);color:var(--yellow);padding:2px 10px;border-radius:6px;font-size:.62em;vertical-align:middle;letter-spacing:1px}
-  h3{font-size:19px;margin:20px 0 4px}
+  h2{font-size:clamp(24px,5vw,36px);text-transform:uppercase;margin:0 0 6px;line-height:1.15;color:var(--gold2)}
+  h2 .tag{background:linear-gradient(180deg,#e8c766,#b18c22 55%,#8a6d1f);color:#241a05;padding:2px 10px;border-radius:6px;font-size:.62em;vertical-align:middle;letter-spacing:1px;font-family:Verdana,sans-serif;text-shadow:0 1px 0 rgba(255,240,190,.6)}
+  h3{font-size:19px;margin:20px 0 4px;color:var(--cream)}
   p{margin:8px 0}
-  .card{background:var(--card);border:3px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;box-shadow:6px 6px 0 var(--ink)}
+  .card{background:linear-gradient(180deg,#241708,#170f06);border:2px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;box-shadow:0 16px 30px rgba(0,0,0,.7),inset 0 2px 3px rgba(255,235,180,.12)}
   .step{display:flex;gap:14px;align-items:flex-start}
-  .num{flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:var(--yellow);border:3px solid var(--ink);font-size:26px;font-weight:bold;display:flex;align-items:center;justify-content:center}
-  .cost{display:inline-block;background:var(--ink);color:var(--yellow);font-weight:bold;padding:2px 10px;border-radius:20px;font-size:13px;margin-top:6px}
-  .trap{border-color:var(--red);box-shadow:6px 6px 0 var(--red)}
+  .num{flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe98a,var(--gold) 60%,#7a5f14);border:2px solid #6d5513;font-size:26px;font-weight:bold;display:flex;align-items:center;justify-content:center;color:#241a05;box-shadow:0 4px 10px rgba(0,0,0,.7)}
+  .cost{display:inline-block;background:linear-gradient(180deg,#e8c766,#b18c22 55%,#8a6d1f);color:#241a05;font-weight:bold;padding:2px 10px;border-radius:20px;font-size:13px;margin-top:6px;font-family:Verdana,sans-serif;text-shadow:0 1px 0 rgba(255,240,190,.6)}
+  .trap{border-color:var(--red)}
   .trap h3{color:var(--red);margin-top:0}
-  .ok{border-color:var(--blue);box-shadow:6px 6px 0 var(--blue)}
-  table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff}
-  th,td{border:2px solid var(--ink);padding:9px 11px;text-align:left;font-size:15px}
-  th{background:var(--yellow)}
+  .ok{border-color:var(--gold2)}
+  table{width:100%;border-collapse:collapse;margin:12px 0;background:var(--card)}
+  th,td{border:1px solid #4a3a20;padding:9px 11px;text-align:left;font-size:15px}
+  th{background:linear-gradient(180deg,#e8c766,#b18c22 55%,#8a6d1f);color:#241a05;font-family:Verdana,sans-serif;text-shadow:0 1px 0 rgba(255,240,190,.6)}
   ul{margin:8px 0 8px 20px;padding:0}
   li{margin:5px 0}
   .big{font-size:19px}
   .small{font-size:13px}
-  a{color:var(--blue);font-weight:bold}
-  footer{border-top:5px solid var(--ink);background:var(--yellow);padding:22px 18px;text-align:center;font-size:14px}
-  .word{background:#fff;border:2px dashed var(--ink);border-radius:10px;padding:10px 14px;margin:10px 0}
-  .word b{text-transform:uppercase}
+  a{color:var(--gold2);font-weight:bold}
+  footer{border-top:3px solid var(--gold);background:linear-gradient(180deg,#140d05,#0b0703);padding:22px 18px;text-align:center;font-size:14px;color:var(--dim)}
+  footer a{color:var(--gold2)}
+  .word{background:linear-gradient(180deg,#241708,#170f06);border:2px dashed var(--dim);border-radius:10px;padding:10px 14px;margin:10px 0}
+  .word b{text-transform:uppercase;color:var(--gold2)}
+  .teaser{margin-top:44px;border:3px solid var(--gold);border-radius:14px;background:linear-gradient(160deg,#2c1e0e,#120b04);padding:30px 24px;text-align:center;box-shadow:0 24px 50px rgba(0,0,0,.8),0 0 0 2px rgba(201,162,39,.2)}
+  .teaser .kicker{font-family:Verdana,sans-serif;font-weight:bold;letter-spacing:3px;text-transform:uppercase;font-size:13px;color:var(--gold2)}
+  .teaser h2{font-size:clamp(34px,7vw,58px);margin:8px 0 6px;color:var(--gold2);text-shadow:0 0 22px rgba(232,199,102,.35)}
+  .teaser p{max-width:680px;margin:10px auto;font-size:17px}
+  .teaser .fee{display:inline-block;background:linear-gradient(180deg,#e8c766,#b18c22 55%,#8a6d1f);color:#241a05;font-weight:bold;padding:4px 14px;border-radius:20px;font-size:15px;margin-top:10px;font-family:Verdana,sans-serif;text-shadow:0 1px 0 rgba(255,240,190,.6)}
 </style>
 </head>
 <body>
-<div class="hazard"></div>
 <header>
   <div class="kicker">A crash-test guide for ape buyers</div>
   <h1>ApEd <span class="out">for</span> Dummies</h1>
@@ -115,8 +119,9 @@
   </div></div>
 
   <div class="card step"><div class="num">3</div><div>
-    <h3>Mint your ape on OpenSea</h3>
-    <p>The mint happens on <b>OpenSea</b>, on the <a href="https://opensea.io/collection/aped-199156882">official ApEd drop page</a> — the link comes from the project account, <b>@Notgregg0420</b> on X, and nowhere else. Connect your wallet, pick mint, confirm the transaction. The price is <b>$7</b>, charged in ETH at that day's rate. There are 414 apes for the public; 30 are reserved for the founder and never sold.</p>
+    <h3>Mint your ape on the official mint page</h3>
+    <p>The mint happens on the project's own <a href="https://pixeldregsz-cmyk.github.io/aped-mint/">official mint page</a> — the link comes from the project account, <b>@Notgregg0420</b> on X, and nowhere else. The page reads the price live from the chain and test-runs your exact transaction before your wallet even opens, and it asks for that one transaction and nothing else — no approvals, ever. The price is set on-chain at about <b>$7</b> in ETH; the page shows the exact figure. There are 414 apes for the public; 30 are reserved for the founder and never sold.</p>
+    <p><b>Use a burner wallet:</b> a fresh wallet funded with only what the mint needs. Connect that one, not the wallet that holds your life. The mint page itself walks you through the checks — read its red card before you connect.</p>
     <span class="cost">Cost: $7 in ETH + a network fee of a few cents</span>
   </div></div>
 
@@ -134,7 +139,7 @@
 
   <div class="card step"><div class="num">5</div><div>
     <h3>Meet your ape</h3>
-    <p>Open your ape's page on OpenSea. You will see its portrait, its traits, its rarity tier — and the things no ordinary NFT shows: <b>its wallet address</b> and its <b>standing</b>, computed live from what its wallet actually holds. Look your ape up in the agent directories and you will find its identity record waiting. That is your ape, checked in to the agent world.</p>
+    <p>Open your ape's page on OpenSea. You will see its portrait, its traits, its rarity tier — and the thing no ordinary NFT shows: <b>its own wallet address</b>, printed on the label where you can check it on-chain yourself. Look your ape up in the agent directories and you will find its identity record waiting. That is your ape, checked in to the agent world.</p>
     <span class="cost">Cost: free, and worth the minute it takes</span>
   </div></div>
 </section>
@@ -164,8 +169,19 @@
       <li><b>Or just tell it what to do.</b> Type your rules in plain English and the ape turns them into a strategy, running on your own AI key.</li>
     </ul>
   </div>
-  <p>Later, two apes in the same wallet can breed — babies arrive as cubs and grow on the time they are held. Breeding costs a fee in the project token, half burned and half to the treasury. Details land with the token announcement.</p>
+  </section>
+
+<section class="teaser">
+  <div class="kicker">Not open yet — being built now</div>
+  <h2>Breeding is coming</h2>
+  <p>Two apes. One wallet. The <b>Bond Band</b> — free to claim for any pair you own. When breeding opens, you bring a sire and a dam to the <b>Breeding Ground</b>, the Band is fitted, and the ritual plays out in front of you. She leaves expecting.</p>
+  <p><b>Twenty-four hours later, a baby is born</b> — a brand-new ape whose bloodline is written on-chain at the moment of the ritual, so its parentage can never be argued with. The baby is not a picture of its parents. It is a full agent ape: its own wallet, its own registered identity, its own record, from its first breath.</p>
+  <p>Each Gen-0 ape can parent at most three children in its life. Gen-1 apes are the last of their line. When the 444 bloodlines are spent, they are spent forever.</p>
+  <span class="fee">Breeding fee: $20 in USDC — no token, no staking, no games</span>
+  <p class="small" style="color:var(--dim)">The full how-to guide arrives the day the gates open — and only then. Watch @Notgregg0420.</p>
 </section>
+
+
 
 <section>
   <h2>Selling your ape</h2>
@@ -188,7 +204,7 @@
     <tr><td>Running the ape</td><td>Your own capital, in the ape's wallet, in amounts you choose</td></tr>
     <tr><td>The plain-English strategy box</td><td>Your own AI provider key, pay-as-you-go — cents to a few dollars depending on use. Presets need no key at all.</td></tr>
     <tr><td>Resale royalty</td><td>15% of the sale price, paid by the seller — standard for the collection</td></tr>
-    <tr><td>Breeding (optional, later)</td><td>A fee in the project token; half burned, half to the treasury</td></tr>
+    <tr><td>Breeding (optional, opening soon)</td><td>$20 in USDC — see the teaser above</td></tr>
   </table>
 </section>
 
@@ -196,7 +212,7 @@
   <h2>Dummy traps — the full list</h2>
   <div class="card trap">
     <ul>
-      <li><b>Fake mint sites.</b> The only mint is the <a href="https://opensea.io/collection/aped-199156882">OpenSea drop page</a> linked from @Notgregg0420. A DM with a "private mint link" is a theft link. Check the contract before you sign anything: the only genuine ApEd contract on Base is 0x8baf3fe97cbffa5c4055b77a71de4194c55a8121. If the address is different, it is not us.</li>
+      <li><b>Fake mint sites.</b> The only mint is the <a href="https://pixeldregsz-cmyk.github.io/aped-mint/">official mint page</a> — address <b>pixeldregsz-cmyk.github.io/aped-mint</b> — linked from @Notgregg0420. A DM with a "private mint link" is a theft link, and so is any page at a different address. Check the contract before you sign anything: the only genuine ApEd contract on Base is 0x8baf3fe97cbffa5c4055b77a71de4194c55a8121. If the address is different, it is not us.</li>
       <li><b>Seed phrase requests.</b> Always robbery. See Step 1.</li>
       <li><b>"Activation" or "unlock" fees.</b> ApEd has none, at any stage, ever.</li>
       <li><b>People promising returns.</b> Nobody from this project will ever tell you an ape will make you money. Anyone who does is not us.</li>
@@ -212,7 +228,7 @@
   <div class="word"><b>Gas</b> — the small network fee every transaction pays. On Base, cents.</div>
   <div class="word"><b>Mint</b> — the moment an ape is created and first sold. Ours is $7 on OpenSea.</div>
   <div class="word"><b>Agent identity</b> — an agent's registration in the open registry: a number, an owner, and a record, checkable by anyone.</div>
-  <div class="word"><b>Standing</b> — a live readout of what an ape's wallet holds, shown on its page. It moves both ways, because it's real.</div>
+  <div class="word"><b>Standing</b> — a readout of what an ape's wallet holds, computed from the chain itself. It moves both ways, because it's real.</div>
 </section>
 
 </div>
@@ -221,6 +237,5 @@
   <p>Project account: <a href="https://x.com/Notgregg0420">@Notgregg0420</a> · Contract: <a href="https://github.com/pixeldregsz-cmyk/aped-apes">github.com/pixeldregsz-cmyk/aped-apes</a></p>
   <p class="small">This guide explains the mechanics. It is not financial advice, and nothing in it promises a return.</p>
 </footer>
-<div class="hazard"></div>
 </body>
 </html>
